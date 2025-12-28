@@ -1,0 +1,112 @@
+
+/* Vendas.css */
+.vendas-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.vendas-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+  
+}
+
+.livros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  background: oklch(68.1% 0.162 75.834);
+}
+
+.livro-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  background: oklch(96.2% 0.018 272.314);
+}
+
+.livro-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.livro-imagem-container {
+  height: 220px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f5;
+}
+
+.livro-imagem {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.livro-info {
+  padding: 15px;
+}
+
+.livro-titulo {
+  font-size: 1.1rem;
+  margin: 0 0 10px 0;
+  color: #222;
+  font-weight: 600;
+}
+
+.livro-autor,
+.livro-ano,
+.livro-genero,
+.livro-editora,
+.livro-isbn {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.livro-autor {
+  font-style: italic;
+}
+
+.livro-isbn {
+  font-family: monospace;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+
+/* Estilos para o botão Comprar */
+.btn-comprar {
+  background-color: #4CAF50; /* Verde */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+  transition: background-color 0.3s;
+}
+
+.btn-comprar:hover {
+  background-color: #45a049; /* Verde mais escuro */
+}
+
+.btn-comprar:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Estilo para a informação de estoque */
+.livro-estoque {
+  font-size: 0.9em;
+  color: #666;
+  margin-top: 5px;
+}

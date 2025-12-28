@@ -1,0 +1,209 @@
+
+/* PedidoForm.css */
+
+.pedido-form-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  background-color: rgba(255, 255, 255, 0.9);
+  position: relative;
+  overflow: hidden;
+}
+
+.pedido-form-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #6e8efb 0%, #a777e3 100%);
+  z-index: -1;
+  opacity: 0.8;
+}
+
+.pedido-form-container h2 {
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-weight: 600;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.pedido-form-container h2::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(to right, #6e8efb, #a777e3);
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.form-control {
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  padding: 10px 15px;
+  transition: all 0.3s ease;
+  box-shadow: none;
+}
+
+.form-control:focus {
+  border-color: #a777e3;
+  box-shadow: 0 0 0 0.2rem rgba(167, 119, 227, 0.25);
+}
+
+.item-pedido {
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.item-pedido:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.livro-info {
+  background-color: #e9ecef;
+  padding: 0.5rem;
+  border-radius: 6px;
+}
+
+.livro-info p {
+  margin-bottom: 0;
+  font-weight: 500;
+  color: #495057;
+}
+
+.btn {
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn-primary {
+  background: linear-gradient(to right, #6e8efb, #a777e3);
+  color: white;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(167, 119, 227, 0.4);
+}
+
+.btn-danger {
+  background-color: #ff6b6b;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #fa5252;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: #adb5bd;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #868e96;
+  transform: translateY(-2px);
+}
+
+.alert {
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .pedido-form-container {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+  
+  .form-row {
+    flex-direction: column;
+  }
+  
+  .form-group {
+    margin-bottom: 1rem;
+  }
+  
+  .form-group.col-md-2 {
+    width: 100%;
+  }
+  
+  .form-group.col-md-6 {
+    width: 100%;
+  }
+}
+
+/* Animation for form elements */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.pedido-form-container > * {
+  animation: fadeIn 0.5s ease forwards;
+}
+
+.pedido-form-container h2 {
+  animation-delay: 0.1s;
+}
+
+.form-group {
+  animation-delay: 0.2s;
+}
+
+.item-pedido {
+  animation-delay: 0.3s;
+}
+
+.btn {
+  animation-delay: 0.4s;
+}
+
+
+.pedido-form-container .form-group, h4 {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centraliza os labels */
+}
+
+.pedido-form-container .form-control {
+  width: 100%;
+  max-width: 500px; /* Mantém o tamanho consistente */
+  margin: 0 auto; /* Centraliza o input */
+}

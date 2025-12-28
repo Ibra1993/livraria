@@ -1,0 +1,51 @@
+.tabela-itens {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  table-layout: fixed; /* força largura fixa */
+}
+
+.tabela-itens th,
+.tabela-itens td {
+  border: 1px solid #ccc;
+  padding: 4px;              /* menor padding */
+  text-align: center;
+  font-size: 14px;           /* fonte menor */
+  word-wrap: break-word;
+}
+
+.tabela-itens th:nth-child(1),
+.tabela-itens td:nth-child(1) {
+  width: 20%;
+}
+
+.tabela-itens th:nth-child(2),
+.tabela-itens td:nth-child(2) {
+  width: 20%;
+}
+
+.tabela-itens th:nth-child(3),
+.tabela-itens td:nth-child(3) {
+  width: 20%;
+}
+
+.tabela-itens th:nth-child(4),
+.tabela-itens td:nth-child(4) {
+  width: 20%;
+}
+
+.tabela-itens thead {
+  background-color: #f2f2f2;
+}
+
+.tabela-container {
+  padding: 20px;
+  max-width: 700px;          /* limita largura total */
+  margin: auto;
+}
+
+.tabela-titulo {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 20px;
+}

@@ -1,0 +1,72 @@
+
+/* FormularioEditarCapa.css */
+
+.container-editar-capa {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container-editar-capa h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+.container-editar-capa form {
+  display: flex;
+  flex-direction: column;
+}
+
+.container-editar-capa label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #444;
+}
+
+.container-editar-capa input[type="text"] {
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+}
+
+.container-editar-capa input[type="text"]:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.container-editar-capa button {
+  padding: 12px;
+  background-color: #007bff;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.container-editar-capa button:hover {
+  background-color: #0056b3;
+}
+
+.container-editar-capa p {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.container-editar-capa p[style*="green"] {
+  color: green;
+}
+
+.container-editar-capa p[style*="red"] {
+  color: red;
+}
+

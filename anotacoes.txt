@@ -1,0 +1,91 @@
+
+Primeiro passo: --> criar a máquina viartual
+ Comando ---> py -m venv venv
+
+=======================================================
+Segundo passo:  ativar a máquina viartual
+ Comando ----> ./venv/Scripts/activate
+
+ =======================================================
+Terceiro passo: 
+CTR + SHIFT + P  Python: Select Intepreter depois selecionar Python3.12.5('venv':venv)
+ 
+=========================================================
+Quarto passo: Instalar o django 
+Comando ---> pip install django
+
+=========================================================
+Quinto passo: Instalar o django e django-framework
+Comando ---> pip install djangorestframework django-cors-headers
+
+=============================================================
+Sexto passo: Iniciar o projeto
+Comando ---> django-admin startproject <nome_do_projeto> .
+
+==============================================================
+Sétimo passo: criar o aplicativo
+Comando ---> py manage.py startapp <nome_da_aplicacao>
+
+================================================================
+Oitavo passo: adiconar no settings.py da raiz da aplicação no INSTALLED_APPS.
+1. 'rest_framework',
+2. 'corsheaders',
+3. ' <nome_do_projeto>'
+
+No MIDDLEWARE adiconar: 'corsheaders.middleware.CorsMiddleware'
+
+
+=====================================================================
+
+Nono passo: instalar o driver do bbanco de dados que vá ser usado
+Comando para mysql ---> pip install mysqlclient
+
+=======================================================================
+
+Dica prática (MVC no Django)
+Você está fazendo uma separação inspirada no MVC do Java, o que é ótimo para organização.
+Mas no Django, o mínimo necessário para que o framework funcione corretamente é:
+
+__init__.py no diretório do app (livro/)
+
+__init__.py no diretório onde estão os modelos (ex: models/)
+
+✔️ Conclusão
+Você não precisa de __init__.py em todas as pastas, mas sim:
+
+No app Django (livro/): obrigatório
+
+Em subpastas com código relevante que o Django precisa enxergar diretamente (models/, por exemplo)
+
+Em outras pastas (como services/, repositories/): opcional, mas bom para manter a importação organizada
+
+==============================================================
+
+✔ Resumo de como importar corretamente:
+Quando estiver importando arquivos entre subpastas do seu projeto, o caminho precisa começar pela app raiz registrada no Django, nesse caso livraria.
+
+Então, sempre:
+
+python
+Copiar
+Editar
+from livraria.livro.<subpasta> import <arquivo>
+
+==================================================================
+Ao criar/adicionar uma nova classe execute:
+Criar a migração:
+
+1. ---> 
+2. ---> python manage.py migrate
+Obs:Isso executa o SQL necessário no banco de dados para criar a nova tabela
+
+=======================================================================
+
+⚠️ Não use titulo_da_capa nem selo_editora, mesmo que esses sejam os nomes no banco (db_column). 
+O serializer usa os nomes do model, não os nomes das colunas no banco de dados.
+
+==============================================
+Crai projeto rect usando vite:
+npm create vite@latest frontend --template react
+================================================
+
